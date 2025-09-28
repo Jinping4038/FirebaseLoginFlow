@@ -6,6 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		EAD1F2342E8892DC00508846 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = EAD1F2332E8892DC00508846 /* FirebaseAnalytics */; };
+		EAD1F2362E8892DC00508846 /* FirebaseAnalyticsCore in Frameworks */ = {isa = PBXBuildFile; productRef = EAD1F2352E8892DC00508846 /* FirebaseAnalyticsCore */; };
+		EAD1F2382E8892DC00508846 /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = EAD1F2372E8892DC00508846 /* FirebaseCrashlytics */; };
+		EAD1F23B2E88DC6A00508846 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = EAD1F23A2E88DC6A00508846 /* FirebaseAuth */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		EAD1F2142E885EEE00508846 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -45,6 +52,11 @@
 			path = LoginFirebaseUITests;
 			sourceTree = "<group>";
 		};
+		EAD1F23C2E88DD3200508846 /* Authentication */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Authentication;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -52,6 +64,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				EAD1F2382E8892DC00508846 /* FirebaseCrashlytics in Frameworks */,
+				EAD1F2342E8892DC00508846 /* FirebaseAnalytics in Frameworks */,
+				EAD1F2362E8892DC00508846 /* FirebaseAnalyticsCore in Frameworks */,
+				EAD1F23B2E88DC6A00508846 /* FirebaseAuth in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -75,9 +91,11 @@
 		EAD1F1FD2E885EEC00508846 = {
 			isa = PBXGroup;
 			children = (
+				EAD1F23C2E88DD3200508846 /* Authentication */,
 				EAD1F2082E885EEC00508846 /* LoginFirebase */,
 				EAD1F2162E885EEE00508846 /* LoginFirebaseTests */,
 				EAD1F2202E885EEE00508846 /* LoginFirebaseUITests */,
+				EAD1F2392E88DC6900508846 /* Frameworks */,
 				EAD1F2072E885EEC00508846 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -90,6 +108,13 @@
 				EAD1F21D2E885EEE00508846 /* LoginFirebaseUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		EAD1F2392E88DC6900508846 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -109,9 +134,14 @@
 			);
 			fileSystemSynchronizedGroups = (
 				EAD1F2082E885EEC00508846 /* LoginFirebase */,
+				EAD1F23C2E88DD3200508846 /* Authentication */,
 			);
 			name = LoginFirebase;
 			packageProductDependencies = (
+				EAD1F2332E8892DC00508846 /* FirebaseAnalytics */,
+				EAD1F2352E8892DC00508846 /* FirebaseAnalyticsCore */,
+				EAD1F2372E8892DC00508846 /* FirebaseCrashlytics */,
+				EAD1F23A2E88DC6A00508846 /* FirebaseAuth */,
 			);
 			productName = LoginFirebase;
 			productReference = EAD1F2062E885EEC00508846 /* LoginFirebase.app */;
@@ -195,6 +225,9 @@
 			);
 			mainGroup = EAD1F1FD2E885EEC00508846;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				EAD1F2322E8892DC00508846 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = EAD1F2072E885EEC00508846 /* Products */;
 			projectDirPath = "";
@@ -407,7 +440,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com..LoginFirebase;
+				PRODUCT_BUNDLE_IDENTIFIER = com.MyProject.LoginFirebase;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -434,7 +467,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com..LoginFirebase;
+				PRODUCT_BUNDLE_IDENTIFIER = com.MyProject.LoginFirebase;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -550,6 +583,40 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		EAD1F2322E8892DC00508846 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.3.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		EAD1F2332E8892DC00508846 /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EAD1F2322E8892DC00508846 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		EAD1F2352E8892DC00508846 /* FirebaseAnalyticsCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EAD1F2322E8892DC00508846 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsCore;
+		};
+		EAD1F2372E8892DC00508846 /* FirebaseCrashlytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EAD1F2322E8892DC00508846 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCrashlytics;
+		};
+		EAD1F23A2E88DC6A00508846 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EAD1F2322E8892DC00508846 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = EAD1F1FE2E885EEC00508846 /* Project object */;
 }
